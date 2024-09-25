@@ -1,1 +1,1 @@
-[XKLD](<iframe src="https://docs.google.com/spreadsheets/d/1_5UxQtVYqrQvnEN4S-qoMmsqsOdsdgC_hDXIEumc_gc/pubhtml?gid=1655927810&amp;single=true&amp;widget=true&amp;headers=false"></iframe>)<iframe src="https://docs.google.com/spreadsheets/d/1_5UxQtVYqrQvnEN4S-qoMmsqsOdsdgC_hDXIEumc_gc/pubhtml?gid=1655927810&amp;single=true&amp;widget=true&amp;headers=false"></iframe>
+[xkld](https://docs.google.com/spreadsheets/d/1_5UxQtVYqrQvnEN4S-qoMmsqsOdsdgC_hDXIEumc_gc/edit?usp=sharing)
