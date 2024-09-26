@@ -1,4 +1,4 @@
-Tăng cường công tác tuyên truyền, nâng cao nhận thức về đi làm việc ở nước ngoài theo hợp đồng
+**Tăng cường công tác tuyên truyền, nâng cao nhận thức về đi làm việc ở nước ngoài theo hợp đồng**
 
 ĐTO - Nhiều năm qua, công tác đưa người lao động (NLĐ) đi làm việc ở nước ngoài theo hợp đồng là một trong những nhiệm vụ trọng tâm của tỉnh nhằm tạo việc làm, nâng cao kiến thức, kỹ năng, tác phong làm việc cho NLĐ, được sự đồng tình, hưởng ứng của người dân. Tuy nhiên, thời gian gần đây, tại một số địa phương trong tỉnh xuất hiện tình trạng tổ chức, cá nhân tuyên truyền, tư vấn, tuyển dụng lao động đưa đi làm việc ở nước ngoài theo hình thức hợp đồng cá nhân, lao động thời vụ hoặc đưa đi du học vừa học, vừa làm… trái với quy định của pháp luật, có nguy cơ mất an ninh, trật tự tại một số địa phương. 
 
