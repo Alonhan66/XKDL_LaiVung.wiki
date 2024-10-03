@@ -1,2 +1,3 @@
 1- [Bảng Tổng hợp XKLĐ của 12 xã năm 2024](https://sheet.zohopublic.com/sheet/publishedsheet/19a68ecfb50c4802c1fe8b60a1d55376d1648eef4cd9f906e901d4a6c49e2fb0?type=grid)
 <br>2- [Danh sách chi tiết các xã](https://sheet.zohopublic.com/sheet/publishedsheet/d7893fe92b1e7dab26d0ba62705be365bff480b18842ae69c32a621a29d7a73d?type=grid)</br>
+<br>3- [Danh sách theo dõi lao động đi làm việc nước ngoài trở về](https://sheet.zohopublic.com/sheet/publishedrange/8c5f153d347b18a6fc1659a10cf8e8c99fa262596f4130c503936a2543006309?type=grid)</br>
